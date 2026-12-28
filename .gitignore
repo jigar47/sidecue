@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.vercel/
+*.log
+*.pem
+*.key
+.DS_Store
+coverage/
+public/effects.js
+public/effects.css

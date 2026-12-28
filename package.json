@@ -1,0 +1,25 @@
+{
+  "name": "sidecue-vercel",
+  "version": "1.0.0",
+  "description": "Real-time teammate cues alongside a live meeting",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node local.js",
+    "build": "esbuild src/effects.jsx --bundle --jsx=automatic --minify --outfile=public/effects.js",
+    "prestart": "npm run build"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "ioredis": "^6.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "ws": "^8.23.3"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0"
+  },
+  "private": true
+}
