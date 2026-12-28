@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/screenshots/logo.png" width="76" alt="SideCue waveform">
+<img src="docs/screenshots/logo.png" width="76" alt="SideCue logo">
 
 # SideCue
 
@@ -53,7 +53,7 @@ The host sees one link per identity, the participant code and live status. Copy 
 
 | Host controls | Guest confirmation |
 | --- | --- |
-| ![Personal links with URLs obscured and a connected device](docs/screenshots/links.png) | ![Brinda confirms the name and P01 identity](docs/screenshots/join.png) |
+| ![Personal links with URLs obscured and a connected device](docs/screenshots/links.png) | ![Maya confirms the name and P01 identity](docs/screenshots/join.png) |
 
 > [!WARNING]
 > Anyone with a personal link can act as that participant and receive their available session history. Send it privately. Disconnecting a device does not invalidate the invitation. End the meeting if a link is exposed.
@@ -72,7 +72,7 @@ For a specific request, type up to 180 characters. Suggestions come from a built
 
 The sender appears on the left, the cue in the center and the recipient on the right. The example below shows a teammate offering a handoff. Use the close button to dismiss the current cue. History remains available for the session.
 
-![A Take over signal from Brinda to Jigar](docs/screenshots/handoff.png)
+![A Take over signal from Maya to Jigar](docs/screenshots/handoff.png)
 
 ### 5. Keep a phone next to the call
 
